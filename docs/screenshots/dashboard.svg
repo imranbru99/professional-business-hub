@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#eef1f6"/>
+<rect x="0" y="0" width="1440" height="96" rx="0" fill="#ffffff"/>
+<circle cx="40" cy="48" r="14" fill="#334155"/>
+<text x="68" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Driftfield</text>
+<text x="68" y="68" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Professional Business Hub</text>
+<text x="1400" y="54" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Busan · KRW</text>
+<text x="36" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">ACTIVE</text>
+<text x="328" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">3</text>
+<rect x="28" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="50" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hana Pham</text>
+<text x="50" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Matter</text>
+<text x="50" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,360</text>
+<text x="50" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="28" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Kenji Tan</text>
+<text x="50" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="50" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,384</text>
+<text x="50" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="28" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mei Pham</text>
+<text x="50" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="50" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,408</text>
+<text x="50" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="28" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sora Tan</text>
+<text x="50" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="50" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,432</text>
+<text x="50" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<text x="388" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">WAITING</text>
+<text x="680" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">4</text>
+<rect x="380" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="402" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Minh Pham</text>
+<text x="402" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="402" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,371</text>
+<text x="402" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="380" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Aya Tan</text>
+<text x="402" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="402" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,395</text>
+<text x="402" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="380" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Wei Pham</text>
+<text x="402" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="402" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,419</text>
+<text x="402" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="380" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Haruto Tan</text>
+<text x="402" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="402" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,443</text>
+<text x="402" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<text x="740" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">BILLED</text>
+<text x="1032" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">5</text>
+<rect x="732" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="754" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Linh Pham</text>
+<text x="754" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="754" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,382</text>
+<text x="754" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="732" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Jiwoo Tan</text>
+<text x="754" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="754" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,406</text>
+<text x="754" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="732" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">An Pham</text>
+<text x="754" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="754" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,430</text>
+<text x="754" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="732" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Riku Tan</text>
+<text x="754" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="754" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,454</text>
+<text x="754" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<text x="1092" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">FILED</text>
+<text x="1384" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">6</text>
+<rect x="1084" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="1106" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hana Pham</text>
+<text x="1106" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="1106" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,393</text>
+<text x="1106" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="1084" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Kenji Tan</text>
+<text x="1106" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="1106" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,417</text>
+<text x="1106" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="1084" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mei Pham</text>
+<text x="1106" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="1106" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,441</text>
+<text x="1106" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+<rect x="1084" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sora Tan</text>
+<text x="1106" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Matter</text>
+<text x="1106" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">₩3,465</text>
+<text x="1106" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Busan</text>
+</svg>
